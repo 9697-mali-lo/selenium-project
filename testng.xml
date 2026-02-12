@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Btl Full Automation Suite">
+    <test name="End To End Tests">
+        <classes>
+            <class name="tests.BtlBasicTests"/>
+            <class name="tests.BtlCalculatorTests"/>
+            <class name="tests.UnemploymentTests"/>
+            <class name="tests.BtlNavigationTests"/>
+        </classes>
+    </test>
+</suite>
